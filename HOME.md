@@ -1,3 +1,3 @@
 Welcome to the teams-langchain-js wiki!
 
-[Using ChatGPT to generate tools from Swaggers](ChatGPTSwagger)
+[Using ChatGPT to generate tools from Swaggers](Creating-tools-from-swaggers)
