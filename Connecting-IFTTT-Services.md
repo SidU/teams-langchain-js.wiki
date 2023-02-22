@@ -3,22 +3,26 @@
 1. Go to [https://ifttt.com/create](https://ifttt.com/create)
 
 ## Configuring the "If This"
-2. Click "If This" and search for Webhooks.
-3. Choose the first option to "Receive a web request with a JSON payload".
-4. Choose an Event Name specific to the service you plan to connect to make it easy for you to manage the webhook URL, e.g., Spotify.
-5. Click Create Trigger.
+2. Click on the "If This" button in the IFTTT interface.
+3. Search for "Webhooks" in the search bar.
+4. Choose the first option for "Receive a web request with a JSON payload."
+5. Choose an Event Name that is specific to the service you plan to connect to. This will make it easier for you to manage the webhook URL. For example, if you're connecting to Spotify, you could use "Spotify" as your Event Name.
+6. Click the "Create Trigger" button to save your settings and create your webhook.
 
 ## Configuring the "Then That"
-6. Now tap "Then That" and search for the service you wish to connect, e.g., Spotify.
-7. Choose an action from the service, e.g., Add track to a playlist.
-8. Configure the action. For "Add track to a playlist", we have the option to choose a playlist name, e.g., "Songs from AI".
-9. Reference the JSON Payload received by the Webhook in your action. For the Spotify scenario here, choose "{{JsonPayload}}" for search query.
-10. Tap Create Action.
-11. Hit Finish and you are good to go!
+7. Tap on the "Then That" button in the IFTTT interface.
+8. Search for the service you want to connect, such as Spotify.
+9. Choose an action from the service, such as "Add track to a playlist".
+10. Configure the action by specifying the necessary details, such as the playlist name, e.g., "Songs from AI".
+11. Reference the JSON Payload received by the Webhook in your action. For the Spotify scenario, choose "{{JsonPayload}}" as your search query.
+12. Tap the "Create Action" button to save your action settings.
+13. Once you have finished configuring your action, click the "Finish" button to complete the setup.
+
+Congratulations! You have successfully connected the Webhook to the desired service, and you're ready to start receiving data and triggering actions 🎉
 
 ## Finishing up
 12. To get your webhook URL go to [https://ifttt.com/maker_webhooks/settings](https://ifttt.com/maker_webhooks/settings)
-13. Copy the URL value from there. It's of the form https://maker.ifttt.com/use/YOUR_IFTTT_KEY.
+13. Copy the IFTTT key value from there. It's of the form https://maker.ifttt.com/use/`YOUR_IFTTT_KEY`.
 
 # Connecting the IFTTT Webhook to LangChain
 In your code when you initialize the agent, instantiate the IFTTTWebhook tool as follows:
